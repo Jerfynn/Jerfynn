@@ -1,141 +1,26 @@
-<div align="center">
+### Hi, I'm Jerfin
 
-#  Jerfin
+Electronics and communication engineer working on robotics and embedded
+software: ground stations, sonar tools and onboard code for underwater and
+surface vehicles, drone telemetry, and the desktop and mobile apps that go
+with them.
 
-### Electronics & Communication Engineer | Robotics Developer | Embedded Systems Enthusiast
+Portfolio: https://jerfynn.github.io/portfolio/
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=800&lines=Robotics+Developer;Embedded+Systems+Engineer;Drone+%26+Marine+Robotics;AI+%7C+Computer+Vision+%7C+IoT;Flutter+Application+Developer" />
+**At Xera** I build the software side of marine vehicles: a Ping360 sonar
+viewer, the vessel's onboard backend (AHRS, GPS, BMS, thrusters), a glider
+telemetry station, the Trinetra TS-100 ground station and an Android app for
+long-range PTZ cameras. That code is private.
 
-<br>
+**Public projects**
 
-![Profile Views](https://komarev.com/ghpvc/?username=Jerfynn&style=for-the-badge)
-![GitHub Followers](https://img.shields.io/github/followers/Jerfynn?style=for-the-badge)
-![GitHub Stars](https://img.shields.io/github/stars/Jerfynn?style=for-the-badge)
+- [JerGroundStation](https://github.com/Jerfynn/JerGroundStation): MAVLink ground control station in Flutter
+- [DJI-Osmo-Mobile-6](https://github.com/Jerfynn/DJI-Osmo-Mobile-6): ROS 2 / Gazebo model of a 3-axis gimbal with a PID stabiliser
+- [NfyniQare](https://github.com/Jerfynn/NfyniQare): LAN file transfer app, PySide6, mDNS discovery, resumable TCP transfers
+- [FinTex](https://github.com/Jerfynn/FinTex): real-time chat app, React, Express, Socket.io, PostgreSQL
+- [NfyniQ](https://github.com/Jerfynn/NfyniQ): website for my software studio (in progress)
 
-</div>
+**Tools I use most:** C/C++, Python, Dart/Flutter, Kotlin, ROS 2, Gazebo,
+OpenCV, ESP32, STM32, Raspberry Pi, Jetson, Pixhawk.
 
----
-
-## 🌐 Website
-
-### NfyniQ
-
-**Under Deveopment:**  
-
-https://nfyniq.nfyniq-softech.workers.dev/
-
-https://jerfynn.github.io/NfyniQ/
----
-
----
-
-##  About Me
-
- Electronics & Communication Engineering Student
-
- Passionate about Robotics & Autonomous Systems
-
- Developing Drone Navigation & Control Systems
-
- Building Autonomous Underwater & Surface Vehicles
-
- Exploring AI, Computer Vision & Embedded Intelligence
-
- Creating Mobile Applications using Flutter
-
- Music Composer, Keyboard Player & Content Creator
-
----
-
-##  Technical Stack
-
-### Programming
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart)
-
-### Embedded & Hardware
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino)
-![Raspberry Pi](https://img.shields.io/badge/RaspberryPi-A22846?style=for-the-badge&logo=raspberrypi)
-![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia)
-
-### Robotics & AI
-
-![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros)
-![Gazebo](https://img.shields.io/badge/Gazebo-2F3A4A?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-FF6F00?style=for-the-badge)
-
-### Software Tools
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-
----
-
-##  Featured Projects
-
-| Project | Description |
-|----------|------------|
-|  Autonomous Underwater Vehicle | AHRS, GPS, Telemetry, Thruster Control |
-|  Autonomous Surface Vehicle | Navigation, Monitoring, Data Acquisition |
-|  Drone Control System | PID Control, ROS, Gazebo Simulation |
-|  AI Face Recognition | Real-Time Recognition & Automation |
-|  Flutter Applications | Bluetooth, IoT & Robotics Interfaces |
-
----
-
-##  GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jerfynn&show_icons=true&theme=tokyonight" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jerfynn&layout=compact&theme=tokyonight" />
-
-</div>
-
----
-
-##  Currently Learning
-
- Advanced ROS Development
-
- Autonomous Navigation Algorithms
-
- Embedded AI Systems
-
- Computer Vision for Robotics
-
- Embedded Systems Cybersecurity
-
- Cloud Connected IoT Architectures
-
----
-
-##  Engineering Vision
-
-> Building intelligent autonomous systems that operate across air, land, and marine environments by combining:
-
-### Electronics + Software + Robotics + Artificial Intelligence
-
----
-
-<div align="center">
-
-###  Always Learning • Always Building • Always Improving
-
-<a href="https://github.com/Jerfynn">
-<img src="https://img.shields.io/badge/GitHub-Jerfynn-181717?style=for-the-badge&logo=github">
-</a>
-
-</div>
+Outside of engineering I compose music and play keys.
